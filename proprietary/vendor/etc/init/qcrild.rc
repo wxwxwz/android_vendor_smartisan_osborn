@@ -1,4 +1,5 @@
 service vendor.qcrild /vendor/bin/hw/qcrild
+    file /dev/subsys_modem r
     class main
     user radio
     disabled
